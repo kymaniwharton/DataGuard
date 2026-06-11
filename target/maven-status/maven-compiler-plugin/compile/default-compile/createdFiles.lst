@@ -1,0 +1,6 @@
+dev\dataguard\managers\AutoSaveManager.class
+dev\dataguard\managers\SnapshotManager.class
+dev\dataguard\util\NBTUtil.class
+dev\dataguard\DataGuard.class
+dev\dataguard\commands\DataCommand.class
+dev\dataguard\listeners\PlayerListener.class
