@@ -3,7 +3,7 @@ version: '${project.version}'
 main: dev.dataguard.DataGuard
 api-version: '1.21'
 description: Automatic player and server data saving plugin
-authors: [DataGuard]
+authors: Mctrrm
 
 permissions:
   dataguard.admin:
